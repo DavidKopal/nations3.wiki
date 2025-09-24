@@ -1,4 +1,4 @@
-# # This is the list of cultures in the base game:
+# This is the list of cultures in the base game:
 
 ---
 
