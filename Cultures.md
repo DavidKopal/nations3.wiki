@@ -3,18 +3,21 @@
 ---
 
 > Slavic
->
 > > Names: David, Dawid, Lukas, Marie
+
 > > Dynasties: Jagiellon, Premyslid, Rurikid, Piast
+
 > > Commoner names: Kowal, Mlynarz, Rybak, Chlebek, Stolar, Piekarz
+
 > > Base Production: 3
+
 > > Base Taxes: 1
+
 > > Base Mil: 2
 
 ---
 
 > Germanic
->
 > > Names: Johan, Sigurd, Freydis, Baldric
 > > Dynasties: Wolfric, Ehrenwald, Hohenzollern, Welf
 > > Commoner names: Schmidt, Müller, Bauer, Koch, Fischer, Schneider
